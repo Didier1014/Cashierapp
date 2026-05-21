@@ -4,6 +4,8 @@ import { getCashFlowSummary } from "@/lib/actions/cashflow"
 import { getInvestmentsSummary } from "@/lib/actions/investments"
 import { DashboardClient } from "@/components/dashboard/dashboard-client"
 
+export const dynamic = "force-dynamic"
+
 export default async function DashboardPage() {
   const [salesSummary, expensesSummary, cashFlowSummary, investmentsSummary, monthlySales] =
     await Promise.all([
